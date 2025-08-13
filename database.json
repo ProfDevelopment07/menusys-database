@@ -1,0 +1,169 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@menusys.com",
+      "full_name": "مدير النظام",
+      "role": "admin",
+      "is_active": true,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "business": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "مطعم إيفرلي",
+      "name_en": "Everly Restaurant",
+      "description": "مطعم شهي يقدم أشهى الأطباق",
+      "business_name_en": "Everly Restaurant",
+      "phone": "+966-50-123-4567",
+      "address": "الرياض، المملكة العربية السعودية",
+      "logo": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name_ar": "المقبلات",
+      "name_en": "Appetizers",
+      "description_ar": "أطباق خفيفة قبل الوجبة الرئيسية",
+      "description_en": "Light dishes before the main meal",
+      "icon": "fas fa-utensils",
+      "color": "#FF6B6B",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "name_ar": "الأطباق الرئيسية",
+      "name_en": "Main Dishes",
+      "description_ar": "الأطباق الرئيسية الشهية",
+      "description_en": "Delicious main dishes",
+      "icon": "fas fa-drumstick-bite",
+      "color": "#4ECDC4",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "name_ar": "الحلويات",
+      "name_en": "Desserts",
+      "description_ar": "أشهى الحلويات الشرقية والغربية",
+      "description_en": "Delicious Eastern and Western desserts",
+      "icon": "fas fa-birthday-cake",
+      "color": "#45B7D1",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "name_ar": "المشروبات",
+      "name_en": "Beverages",
+      "description_ar": "مشروبات ساخنة وباردة",
+      "description_en": "Hot and cold beverages",
+      "icon": "fas fa-coffee",
+      "color": "#96CEB4",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "name_ar": "السلطات",
+      "name_en": "Salads",
+      "description_ar": "سلطات طازجة وصحية",
+      "description_en": "Fresh and healthy salads",
+      "icon": "fas fa-leaf",
+      "color": "#FFEAA7",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "category_id": 1,
+      "name_ar": "سلطة سيزر",
+      "name_en": "Caesar Salad",
+      "description_ar": "سلطة طازجة مع صلصة سيزر الشهية",
+      "description_en": "Fresh salad with delicious Caesar dressing",
+      "price": 25,
+      "calories_ar": "150 سعرة حرارية",
+      "calories_en": "150 calories",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "category_id": 2,
+      "name_ar": "ستيك لحم",
+      "name_en": "Beef Steak",
+      "description_ar": "ستيك لحم مشوي على الفحم",
+      "description_en": "Grilled beef steak on charcoal",
+      "price": 85,
+      "calories_ar": "450 سعرة حرارية",
+      "calories_en": "450 calories",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "category_id": 3,
+      "name_ar": "كنافة",
+      "name_en": "Kunafa",
+      "description_ar": "كنافة تقليدية مع جبنة",
+      "description_en": "Traditional kunafa with cheese",
+      "price": 35,
+      "calories_ar": "320 سعرة حرارية",
+      "calories_en": "320 calories",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "category_id": 4,
+      "name_ar": "قهوة تركية",
+      "name_en": "Turkish Coffee",
+      "description_ar": "قهوة تركية تقليدية",
+      "description_en": "Traditional Turkish coffee",
+      "price": 15,
+      "calories_ar": "5 سعرات حرارية",
+      "calories_en": "5 calories",
+      "image": null,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "appearance": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "theme_name": "default",
+      "primary_color": "#667eea",
+      "secondary_color": "#764ba2",
+      "accent_color": "#FFD93D",
+      "text_color": "#333333",
+      "show_status_bar": true,
+      "show_view_toggles": true,
+      "show_calories": true,
+      "show_contact_buttons": true,
+      "created_at": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "orders": [],
+  "order_items": [],
+  "customers": [],
+  "notifications": [],
+  "statistics": []
+} 
